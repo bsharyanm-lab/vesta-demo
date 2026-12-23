@@ -1,0 +1,540 @@
+<!doctype html>
+<html lang="ru"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Веста — окна, двери и жалюзи в Ярославле</title>
+<meta name="description" content="Окна ПВХ, двери, жалюзи и обслуживание окон в Ярославле. Прайс и калькулятор ремонта. Веста, Республиканская ул., 60/17.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Веста — окна, двери и жалюзи в Ярославле">
+<meta property="og:description" content="Окна ПВХ, двери, жалюзи и обслуживание окон в Ярославле. Прайс и калькулятор ремонта. Веста, Республиканская ул., 60/17.">
+<meta property="og:image" content="vesta-logo.webp">
+<meta property="og:locale" content="ru_RU">
+<meta name="theme-color" content="#0284c7">
+<link rel="icon" type="image/webp" href="vesta-logo.webp">
+<style>*{box-sizing:border-box}
+:root{--ink:#0f2a4a;--blue:#0284c7;--line:#dce7ef;--muted:#475569;scroll-padding-top:86px}
+body{background:white;margin:0;color:#0f172a;font:16px/1.5 Arial,sans-serif}
+a,button{color:inherit;text-decoration:none;cursor:pointer}
+button,input,textarea{font:inherit}
+button{border:none;background:none;padding:0}
+svg{width:24px;height:24px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;flex:none}
+.wrap{width:min(1200px,92%);margin:auto}
+.notice{text-align:center;background:#f1f5f9;color:var(--muted);padding:8px 4%;font-size:13px}
+header{background:white;position:sticky;top:0;z-index:5;border-bottom:1px solid var(--line)}
+.bar,nav,.btn,.primary,.line,.actions,.benefits span,.phones a,footer a,#menu a{display:flex;align-items:center;gap:10px}
+.bar,.line{justify-content:space-between}
+.bar{height:80px;color:var(--ink);font-weight:bold}
+.logo b:first-letter{color:var(--blue)}
+nav{gap:clamp(16px,2vw,32px);font-size:15px}
+.primary svg,footer svg,.phones svg{color:var(--blue);width:20px}
+a:hover,summary:hover,#reset,#info:hover,#contacts .box a{color:#0369a1}
+.btn{display:inline-flex;justify-content:center;padding:15px 23px;border-radius:11px;color:white;background:#0369a1;font-weight:bold;white-space:nowrap;line-height:1.35}
+.btn:hover,.step button:hover{background:#075985;color:white}
+.btn.light{color:#0369a1;background:#f0f9ff;border:1px solid #b5dff5}
+.light:hover{background:#daf1ff}
+.bar .btn{padding:13px 20px}
+#burger,.quick{display:none}
+section.wrap{padding:72px 0}
+section.hero{display:grid;grid-template-columns:1fr 1fr;gap:5%;padding:56px 0 66px}
+.badge{display:inline-flex;align-items:center;gap:8px;padding:6px 12px;border:1px solid var(--line);border-radius:24px;font-size:14px;color:var(--muted)}
+.badge b,.rating strong{color:#0369a1;font-size:17px}
+h1,h2,h3,strong,summary{color:var(--ink);line-height:1.16}
+h1,h2,h3,p,figure{margin:0}
+h1{font-size:clamp(46px,5vw,68px);letter-spacing:-.045em;line-height:1.03;margin:22px 0}
+em{display:block;color:var(--blue);font-style:normal}
+p,small,figcaption,.faq details{color:var(--muted)}
+.hero p{font-size:19px;max-width:510px}
+.benefits,.checks,.pair{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
+.benefits{margin:26px 0 32px;gap:12px;font-size:15px}
+.benefits svg{width:21px;height:21px;padding:4px;color:#0369a1;background:#dff4ff;border-radius:50%;stroke-width:3}
+.pic{position:relative;overflow:hidden;border-radius:18px;background:linear-gradient(130deg,#e1f4ff,#b9e3fa);height:245px}
+.pic img,.pic div{width:100%;height:100%;object-fit:cover;display:block}
+.pic img+div{display:none}
+.pic div{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:15px;text-align:center;padding:12px;color:#0369a1;font-size:14px}
+.pic svg{width:62px;height:62px;stroke-width:1.3}
+.mainpic{height:auto;min-height:390px;border-radius:26px;background:linear-gradient(#ffffff12 1px,transparent 1px),linear-gradient(90deg,#ffffff12 1px,transparent 1px),linear-gradient(140deg,#0284c7,#0f2a4a);background-size:35px 35px,35px 35px,cover}
+.mainpic div{color:white}
+.mainpic>*{position:absolute;inset:0}
+.mainpic svg{width:95%;height:auto;stroke:none;fill:initial}
+.sky{background:#f0f9ff}
+.gray{background:#f1f5f9}
+h2{font-size:clamp(30px,3.3vw,44px);letter-spacing:-.035em;margin-bottom:32px}
+h3{font-size:23px;margin-bottom:18px;letter-spacing:-.02em}
+.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.service,.box,.phones a,dialog{background:white;border:1px solid var(--line);border-radius:18px;padding:26px}
+.service{display:grid;grid-template-columns:1fr auto;gap:10px;align-content:start}
+.service svg:first-child{width:50px;height:50px;padding:9px;color:var(--blue);background:#f0f9ff;border-radius:12px;margin-bottom:12px}
+.service svg:last-child{grid-area:1/2;color:var(--blue)}
+.service strong,.service span{grid-column:span 2}
+.service strong,figcaption,.phones a{font-size:20px}
+.service span{font-size:15px;color:var(--muted)}
+.service:hover,.phones a:hover{border-color:var(--blue)}
+.warning{margin:20px 0;padding:14px 18px;background:#f0f9ff;border-left:3px solid #0ea5e9;font-size:15px}
+table{width:100%;border-spacing:0;border:1px solid var(--line);border-radius:14px;overflow:hidden}
+th,td{text-align:left;padding:13px 22px}
+th{background:#e5f4fd;color:var(--ink)}
+thead th{background:var(--ink);color:white}
+td{border-bottom:1px solid var(--line)}
+td+td,thead th+th{width:12%;white-space:nowrap;text-align:right}
+td:last-child{font-weight:bold;color:var(--ink)}
+small{display:block;font-size:14px}
+.split{display:grid;grid-template-columns:1.55fr 1fr;gap:24px;align-items:start}
+.box+.box{margin-top:20px}
+aside{position:sticky;top:94px}
+output{display:block;color:var(--ink);font-size:30px;font-weight:bold;line-height:1.2;margin:16px 0 6px}
+.line{gap:12px}
+.row{border-top:1px solid var(--line);padding:14px 0}
+.row small{margin-top:4px}
+.step{display:flex;align-items:center;color:#0369a1;background:#f0f9ff;border-radius:10px}
+.step button{width:40px;height:42px;border-radius:10px;font-size:23px}
+.step button:disabled{opacity:.35}
+.step b{min-width:30px;text-align:center}
+summary{cursor:pointer;padding:18px 0}
+#calc summary{color:#0369a1}
+.checks{gap:10px}
+.checks label,.agree{display:flex;gap:9px;align-items:center;cursor:pointer;font-size:15px}
+.checks label{border:1px solid var(--line);border-radius:10px;padding:12px}
+.checks label:has(:checked){background:#f0f9ff;border-color:var(--blue)}
+input[type=checkbox]{width:19px;height:19px;accent-color:var(--blue);flex:none;margin:0}
+form{display:grid;gap:14px;margin-top:22px}
+input:not([type=checkbox]),textarea{width:100%;border:1px solid #bacbd8;border-radius:10px;padding:13px;margin-top:5px;font-size:16px}
+.agree{font-size:14px;align-items:flex-start}
+[role=status]{color:#166534;background:#ecfdf5;padding:12px;border-radius:10px;font-size:14px}
+[role=status].error{color:#9f1239;background:#fff1f2}
+textarea{height:115px}
+#gallery h3{margin:44px 0 20px}
+figcaption{margin-top:13px;font-weight:bold;color:var(--ink)}
+.samples .pic{height:200px}
+.samples figcaption,#contacts figcaption{font-size:16px}
+.phones{display:grid;gap:10px}
+.phones a{padding:18px 24px;font-weight:bold}
+.phones .rating{font-size:15px;flex-wrap:wrap;font-weight:normal}
+.rating span{margin-left:auto;color:#0369a1}
+#contacts p{margin:10px 0 18px}
+#contacts figure{display:flex;gap:16px;align-items:center}
+#contacts .pic{flex:none;width:42%;height:145px}
+#contacts .pic div{font-size:12px;gap:6px}
+#contacts svg{max-height:42px}
+.faq details{border-top:1px solid var(--line)}
+.faq details[open]{padding-bottom:20px}
+.faq summary{font-size:19px;list-style:none;padding:22px 0;display:flex;justify-content:space-between;gap:20px}
+.faq summary:after{content:'+';color:var(--blue)}
+.faq details[open] summary:after{content:'−'}
+footer{background:var(--ink);color:#d8eaf7;padding:54px 0 30px}
+.foot{display:grid;grid-template-columns:repeat(4,1fr);gap:22px;align-items:start}
+footer strong{display:block;color:white;margin-bottom:16px}
+footer a{margin:8px 0}
+footer a:hover,#info:hover{color:white}
+footer p{border-top:1px solid #ffffff36;color:#c1d6e5;padding-top:20px;margin:26px 0 10px;font-size:14px}
+#info{text-decoration:underline}
+dialog{max-width:min(440px,94%);color:var(--ink)}
+dialog h3{padding-right:24px}
+dialog p{margin-bottom:14px}
+dialog::backdrop{background:#0f2a4aa8}
+.close{position:absolute;right:16px;top:10px;font-size:28px}
+#cookie{position:fixed;bottom:15px;left:4%;width:min(410px,92%);font-size:14px;padding:14px 18px;background:#fff;border:1px solid var(--line);border-radius:12px;box-shadow:0 6px 24px #0f2a4a22;z-index:4}
+#cookie button{color:#0369a1;margin-left:10px;font-weight:bold}
+@media(max-width:1079px){
+nav{display:none}
+.primary{margin-left:auto;margin-right:12px}
+#burger{display:grid;place-items:center;width:44px;height:44px}
+#burger i{width:24px;height:2px;background:currentColor;box-shadow:0 7px,0 -7px}
+#menu{max-height:75vh;overflow:auto;padding-bottom:16px}
+#menu a{padding:10px;border-top:1px solid var(--line)}
+.grid,.foot{grid-template-columns:repeat(2,minmax(0,1fr))}
+section.hero{gap:24px}
+.actions{flex-wrap:wrap}
+.benefits{font-size:14px}
+.split{grid-template-columns:1.35fr 1fr;gap:14px}
+.box{padding:18px}
+.checks label{font-size:14px;padding:9px}
+}
+@media(max-width:899px){
+.split{grid-template-columns:100%}
+aside{position:static}
+.hero .btn{width:100%}
+.hero p{font-size:17px}
+.benefits{margin:18px 0}
+h1{font-size:43px}
+}
+@media(max-width:767px){
+section.wrap{padding:42px 0}
+section.hero{padding:30px 0 38px;grid-template-columns:100%}
+.grid,.pair{grid-template-columns:100%}
+.mainpic{min-height:275px;aspect-ratio:1.17}
+.bar{height:64px}
+.bar .btn{display:none}
+.primary{font-size:14px;margin-right:0;gap:5px}
+.primary svg{display:none}
+.notice{font-size:12px}
+h1{font-size:clamp(37px,10.6vw,54px);margin:18px 0}
+h2{margin-bottom:22px}
+h3{font-size:21px}
+th,td{font-size:14px;padding:11px 6px}
+td small{font-size:12px}
+td+td{font-size:13px}
+.warning{font-size:14px}
+.step button{width:36px}
+.row{font-size:14px;gap:6px}
+.checks label{font-size:13px;gap:5px;padding:9px 5px}
+.checks{gap:6px}
+.checks input{width:16px;height:16px}
+.quick{display:flex;position:fixed;bottom:12px;right:4%;box-shadow:0 4px 14px #0f2a4a30;padding:12px 16px}
+#cookie{bottom:70px}
+footer{padding-bottom:80px}
+.foot{grid-template-columns:100%}
+.benefits span{gap:6px}
+.benefits{gap:10px 6px}
+}
+@media(max-width:639px){.btn{white-space:normal}}
+[hidden]{display:none!important}
+#gallery .grid .pic{height:clamp(280px,30vw,390px)}
+.samples .pic{height:clamp(215px,23vw,300px)}
+.samples img{object-position:center 61%}
+figure img,.mainpic img{cursor:zoom-in}
+#viewer{padding:0;background:transparent;border:0;max-width:94vw;max-height:92vh}
+#viewer img{display:block;max-height:90vh;max-width:92vw;object-fit:contain}
+#viewer .close{background:white;border-radius:50%;width:42px;height:42px;line-height:1}
+@media(max-width:767px){
+.mainpic{aspect-ratio:1.04}
+#gallery .grid .pic{height:clamp(300px,89vw,420px)}
+}
+@media(min-width:768px) and (max-width:1079px){#gallery .grid figure:last-child{grid-column:span 2}#gallery .grid figure:last-child .pic{height:160px}}
+@media(min-width:900px) and (max-width:1079px){.hero .btn{padding-inline:13px;font-size:15px}}
+
+nav,.actions{gap:0}
+nav a+a{margin-left:clamp(16px,2vw,32px)}
+.actions{margin:-5px}
+.actions .btn{margin:5px}
+@supports not (aspect-ratio:1){
+.benefits svg,.primary svg,.badge b,.agree input,.checks input,.phones svg,footer svg{margin-right:8px}
+.btn svg{margin-left:8px}
+#contacts figure .pic{margin-right:12px}
+@media(max-width:767px){.mainpic{height:86vw}}
+}
+.logo{display:inline-flex;align-items:center;width:fit-content;flex:none;color:var(--ink);--brand-width:108px;--brand-height:44px}
+.logo b{font:bold italic 30px/1.2 Arial}
+.brand-image{display:flex;align-items:center;justify-content:center;width:var(--brand-width);height:var(--brand-height)}
+.brand-image img{width:100%;height:100%;object-fit:contain}
+.brand-image.square{overflow:hidden}
+.brand-image.square img{height:var(--brand-width);flex:none}
+footer .logo{background:#fff;padding:8px 14px;border-radius:10px}
+.primary{white-space:nowrap;flex:none}
+#info,#cookie button{min-height:44px;padding:8px 0}
+#cookie button{padding-inline:8px}
+.agree a,form [role=status] a{color:inherit;text-decoration:underline;text-underline-offset:2px}
+.agree a{color:#0369a1}
+.field-error{display:block;color:#a01432;font-size:14px;margin-top:5px}
+form input[aria-invalid=true]{border-color:#be123c;outline:1px solid #be123c;outline-offset:1px}
+form input:focus-visible{outline:2px solid #0369a1;outline-offset:3px}
+input,button{scroll-margin-block:96px}
+.step button:disabled{cursor:default}
+@media(min-width:1080px) and (max-width:1170px){
+ .bar{gap:8px;font-size:15px}
+ .bar .btn{padding-inline:14px}
+ nav a+a{margin-left:16px}
+}
+@media(max-width:767px){
+ .bar .logo{--brand-height:36px;--brand-width:88px}
+ .bar .logo b{font-size:25px}
+}
+@media(max-width:400px){
+ .bar{gap:4px}
+ .box{padding:14px}
+ .checks{grid-template-columns:100%;gap:8px}
+ .checks label{font-size:14px;padding:11px;gap:9px}
+}
+@media(max-width:350px){
+ .bar .logo{--brand-width:78px}
+ .primary{font-size:13px}
+ #burger{flex:none;width:40px}
+}
+</style></head>
+<body id="top">
+<div class="notice">Демонстрационная версия сайта для компании «Веста». Фотографии и актуальный прайс обновим после согласования.</div>
+<header><div class="wrap bar"><a class="logo" href="#top" aria-label="Веста, на главную"><span class="brand-image"><img src="vesta-logo.webp" alt="Веста — Vesta COMPANY" onload="this.parentElement.classList.toggle('square',this.naturalWidth===this.naturalHeight)" onerror="this.parentElement.hidden=true;this.parentElement.nextElementSibling.hidden=false"></span><b hidden>Веста</b></a><nav><a href="#services">Услуги</a><a href="#prices">Прайс</a><a href="#calc">Калькулятор</a><a href="#gallery">Галерея</a><a href="#contacts">Контакты</a></nav><a class="primary" href="tel:+79023335735"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M8 3L13 10L10 14Q13 20 18 22L22 19L29 24Q27 31 20 28Q6 23 3 10Q2 5 8 3Z"/></svg>+7 (902) 333-57-35</a>
+<button type="button" class="btn" data-open>Заказать звонок</button><button type="button" id="burger" aria-controls="menu" aria-expanded="false" aria-label="Меню"><i></i></button></div>
+<div class="wrap" id="menu" hidden><a href="#services">Услуги</a><a href="#prices">Прайс</a><a href="#calc">Калькулятор</a><a href="#gallery">Галерея</a><a href="#contacts">Контакты</a><a href="tel:+74852320205"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M8 3L13 10L10 14Q13 20 18 22L22 19L29 24Q27 31 20 28Q6 23 3 10Q2 5 8 3Z"/></svg>+7 (4852) 32-02-05</a><a href="tel:+79023335735"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M8 3L13 10L10 14Q13 20 18 22L22 19L29 24Q27 31 20 28Q6 23 3 10Q2 5 8 3Z"/></svg>+7 (902) 333-57-35</a><a href="tel:+74852935735"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M8 3L13 10L10 14Q13 20 18 22L22 19L29 24Q27 31 20 28Q6 23 3 10Q2 5 8 3Z"/></svg>+7 (4852) 93-57-35</a><button type="button" class="btn" data-open>Заказать звонок</button></div></header>
+<main>
+<section class="wrap hero"><div><a class="badge" target="_blank" rel="noopener noreferrer" href="https://yandex.ru/maps/?text=Веста+Республиканская+60/17+Ярославль"><b>★ 4,8</b> на Яндекс Картах</a>
+<h1>Окна, двери<br>и жалюзи <em>в&nbsp;Ярославле</em></h1>
+<p>Остекляем балконы и лоджии, устанавливаем двери из ПВХ и алюминия, ремонтируем окна.</p>
+<div class="benefits"><span><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M3 16L12 25L29 7"/></svg>Расчёт по замерам</span><span><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M3 16L12 25L29 7"/></svg>Регулировка створок</span><span><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M3 16L12 25L29 7"/></svg>Замена стеклопакетов</span><span><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M3 16L12 25L29 7"/></svg>Ремонт сеток</span></div>
+<div class="actions"><a href="#calc" class="btn">Рассчитать стоимость <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M6 16H26M18 8L26 16L18 24"/></svg></a><button type="button" class="btn light" data-open>Оставить заявку</button></div></div>
+<div class="pic mainpic"><img src="blinds.webp" alt="Чёрные горизонтальные жалюзи" onerror="this.remove()"><div><svg class="drawing" viewBox="0 0 520 350" aria-hidden="true">
+  <defs><pattern id="slats" width="160" height="13" patternUnits="userSpaceOnUse"><path d="M0 1H160L156 9H-4Z" fill="#caedff" stroke="white" stroke-width="1"/></pattern>
+  <linearGradient id="glass" x2="1" y2="1"><stop stop-color="#65ccff"/><stop offset="1" stop-color="#006899"/></linearGradient></defs>
+  <g stroke="#c6edff" stroke-width="1" fill="none"><path d="M73 40V8M447 40V8M73 20H447M68 25L78 15M442 25L452 15M55 49H25M55 309H25M39 49V309M34 54L44 44M34 314L44 304"/></g>
+  <path d="M73 49H447V309H73Z" fill="url(#glass)" stroke="white" stroke-width="8"/>
+  <path d="M73 260L220 113H279L83 309H73ZM284 309L447 146V166L304 309Z" fill="white" opacity=".17"/>
+  <path d="M260 49V309" stroke="white" stroke-width="12"/>
+  <path fill="url(#slats)" d="M81 63H246V247H81ZM274 63H439V182H274Z"/>
+  <path stroke="white" stroke-width="2" d="M106 63V246M221 63V246M299 63V181M414 63V181M456 55V221"/>
+  <path stroke="white" stroke-width="9" d="M63 56H458M56 315H464M456 214V229"/>
+  </svg><span>Фото добавим после согласования</span></div></div></section>
+<div class="sky"><section class="wrap" id="services"><h2>Услуги и направления</h2><div class="grid"><a class="service" href="#calc"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M3 4H29V28H3Z M16 4V28M12 14V18M20 14V18M6 13L11 8M21 24L26 19"/></svg><strong>Окна ПВХ</strong><span>По замерам / по телефону</span><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M6 16H26M18 8L26 16L18 24"/></svg></a>
+<a class="service" href="#calc"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M4 28H28M7 28V3H25V28M10 28V6H22V28M18 17H20"/></svg><strong>Двери из ПВХ и алюминия</strong><span>По замерам / по телефону</span><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M6 16H26M18 8L26 16L18 24"/></svg></a>
+<a class="service" href="#calc"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M3 19V5H29V19M12 5V19M20 5V19M2 19H30M4 19V28H28V19M10 19V28M16 19V28M22 19V28"/></svg><strong>Остекление лоджий и балконов</strong><span>По замерам / по телефону</span><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M6 16H26M18 8L26 16L18 24"/></svg></a>
+<a class="service" href="#calc"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M3 4H29V28H3ZM9 9H23V23H9ZM3 4L9 9M29 4L23 9M3 28L9 23M29 28L23 23"/></svg><strong>Отделка откосов</strong><span>По замерам / по телефону</span><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M6 16H26M18 8L26 16L18 24"/></svg></a>
+<a class="service" href="#calc"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M2 27H30M4 27V5H28V27M12 5V27M20 5V27M4 17H12M20 17H28M15 16V19"/></svg><strong>Офисные перегородки</strong><span>По замерам / по телефону</span><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M6 16H26M18 8L26 16L18 24"/></svg></a>
+<a class="service" href="#calc"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M3 4H29V8H3ZM5 12H24M5 16H24M5 20H24M5 24H24M28 8V26M27 27H29"/></svg><strong>Жалюзи и рулонные шторы</strong><span>По замерам / по телефону</span><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M6 16H26M18 8L26 16L18 24"/></svg></a>
+<a class="service" href="#calc"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M3 4H29V9H3ZM5 9V28M27 9V28M5 14H27M5 18H27M5 22H27M5 26H27"/></svg><strong>Рольставни</strong><span>По замерам / по телефону</span><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M6 16H26M18 8L26 16L18 24"/></svg></a>
+<a class="service" href="#prices"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M27 7L22 12L19 9L24 4Q13 2 14 14L4 24Q2 30 8 28L18 18Q30 19 27 7Z"/></svg><strong>Ремонт и обслуживание окон</strong><span>От 100 ₽ / м, от 250 ₽ / шт.</span><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M6 16H26M18 8L26 16L18 24"/></svg></a>
+<a class="service" href="#prices"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M4 3H28V29H4ZM10 3V29M16 3V29M22 3V29M4 10H28M4 16H28M4 22H28"/></svg><strong>Москитные сетки</strong><span>Установка на ПВХ ≈ 650 ₽, на алюминий ≈ 2 500 ₽, ремонт ≈ 500 ₽</span><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M6 16H26M18 8L26 16L18 24"/></svg></a>
+</div></section></div>
+<section class="wrap" id="prices"><h2>Ремонт и обслуживание</h2><p class="warning">Цены из карточки на Яндекс Картах — давно не обновлялись и носят ориентировочный характер. Актуальную стоимость уточняйте по телефону.</p>
+<table aria-label="Прайс-лист на ремонт и обслуживание"><thead><tr><th scope="col">Услуга</th><th scope="col">Ед.</th><th scope="col">Цена</th></tr></thead><tbody><tr><th scope="colgroup" colspan="3">Обслуживание и регулировка</th></tr>
+<tr data-cost="500"><td>Смазка, чистка фурнитуры<small>Цена может отличаться в зависимости от необходимости снятия створки</small></td><td>1 шт.</td><td>500 ₽</td></tr>
+<tr data-cost="500"><td>Регулировка створки фурнитурой<small>Цена может отличаться в зависимости от необходимости снятия створки</small></td><td>1 шт.</td><td>500 ₽</td></tr>
+<tr data-cost="800"><td>Регулировка створки входной двери<small>Цена может отличаться в зависимости от необходимости снятия створки</small></td><td>1 шт.</td><td>800 ₽</td></tr>
+<tr data-cost="1200"><td>Комплексный уход за окнами (смазка фурнитуры, уплотнителей, регулировка створок)<small>Цена может отличаться в зависимости от необходимости снятия створки</small></td><td>1 шт.</td><td>1 200 ₽</td></tr>
+<tr data-cost="350"><td>Замена ответной планки</td><td>1 шт.</td><td>350 ₽</td></tr>
+<tr data-cost="350"><td>Выезд мастера<small>Условия бесплатного выезда уточняйте</small></td><td></td><td>350 ₽</td></tr>
+<tr><th scope="colgroup" colspan="3">Уплотнители и стеклопакет</th></tr>
+<tr data-cost="200"><td>Замена уплотнительной резинки</td><td>1 м</td><td>200 ₽</td></tr>
+<tr data-cost="200"><td>Установка заглушки в паз штапика (белая)</td><td>1 м</td><td>200 ₽</td></tr>
+<tr data-cost="100"><td>Чистка, смазка уплотнителя</td><td>1 м</td><td>100 ₽</td></tr>
+<tr data-cost="650"><td>Замена стеклопакета (работа)<small>Цена может отличаться в зависимости от типа створки</small></td><td></td><td>650 ₽</td></tr>
+<tr><th scope="colgroup" colspan="3">Москитные сетки</th></tr>
+<tr data-cost="650"><td>Установка москитной сетки для окон ПВХ</td><td>1 шт.</td><td>650 ₽</td></tr>
+<tr data-cost="2500"><td>Установка москитной сетки для окон из алюминия</td><td>1 шт.</td><td>2 500 ₽</td></tr>
+<tr data-cost="500"><td>Ремонт, перетяжка москитной сетки<small>Цена может отличаться в зависимости от размеров изделия</small></td><td>1 шт.</td><td>500 ₽</td></tr>
+<tr><th scope="colgroup" colspan="3">Фурнитура и комплектующие</th></tr>
+<tr data-cost="250"><td>Установка ограничителя открывания окна (гребёнка)</td><td>1 шт.</td><td>250 ₽</td></tr>
+<tr data-cost="350"><td>Установка ручки пластиковой без ключа<small>Цена может отличаться в зависимости от типа ручки и производителя</small></td><td></td><td>350 ₽</td></tr>
+<tr data-cost="800"><td>Установка балконной магнитной защёлки</td><td>1 шт.</td><td>800 ₽</td></tr>
+<tr data-cost="1000"><td>Установка детского замка</td><td>1 шт.</td><td>1 000 ₽</td></tr>
+<tr data-cost="1250"><td>Установка доводчика</td><td>1 шт.</td><td>1 250 ₽</td></tr>
+</tbody></table>
+<p class="warning">Цены из карточки на Яндекс Картах — давно не обновлялись и носят ориентировочный характер. Актуальную стоимость уточняйте по телефону.</p><a class="btn" href="#calc">Перейти к расчёту <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M6 16H26M18 8L26 16L18 24"/></svg></a></section>
+<div class="gray"><section class="wrap" id="calc"><h2>Калькулятор стоимости</h2>
+<div class="split"><div><div class="box"><h3>Выберите услуги</h3><div id="popular"></div><details><summary>Ещё 12 позиций из прайса</summary><div id="extra"></div></details></div>
+<div class="box"><h3>Нужен расчёт по замерам</h3><div class="checks"><label><input type="checkbox" value="Окна ПВХ">Окна ПВХ</label><label><input type="checkbox" value="Двери из ПВХ и алюминия">Двери из ПВХ и алюминия</label><label><input type="checkbox" value="Лоджии и балконы">Лоджии и балконы</label><label><input type="checkbox" value="Отделка откосов">Отделка откосов</label><label><input type="checkbox" value="Офисные перегородки">Офисные перегородки</label><label><input type="checkbox" value="Жалюзи">Жалюзи</label><label><input type="checkbox" value="Рулонные шторы">Рулонные шторы</label><label><input type="checkbox" value="Рольставни">Рольставни</label></div></div></div>
+<aside class="box"><div class="line"><strong>Ваш расчёт</strong><button type="button" id="reset">Сбросить</button></div><output></output><small id="hint"></small><form novalidate><label>Телефон<input type="tel" autocomplete="tel" required placeholder="+7 (___) ___-__-__" pattern="\+7 \([0-9]{3}\) [0-9]{3}-[0-9]{2}-[0-9]{2}"></label>
+ <label class="agree"><input type="checkbox" required><span>Соглашаюсь на обработку данных для подготовки заявки. <a href="#about" aria-haspopup="dialog">О демо-версии и данных</a></span></label>
+ <button type="submit" class="btn">Скопировать заявку</button><div role="status" hidden></div>
+ <textarea readonly hidden aria-label="Текст заявки"></textarea><small>Демо-режим. Данные не отправляются.</small></form></aside></div></section></div>
+<section class="wrap" id="gallery"><h2>Галерея работ</h2><div class="grid"><figure><div class="pic "><img src="blinds.webp" alt="Жалюзи и рулонные шторы" onerror="this.remove()"><div><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M3 4H29V8H3ZM5 12H24M5 16H24M5 20H24M5 24H24M28 8V26M27 27H29"/></svg><span>Фото добавим после согласования</span></div></div><figcaption>Жалюзи и рулонные шторы</figcaption></figure><figure><div class="pic "><img src="door.webp" alt="Двери из ПВХ и алюминия" onerror="this.remove()"><div><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M4 28H28M7 28V3H25V28M10 28V6H22V28M18 17H20"/></svg><span>Фото добавим после согласования</span></div></div><figcaption>Двери из ПВХ и алюминия</figcaption></figure><figure><div class="pic "><div><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M4 3H28V29H4ZM10 3V29M16 3V29M22 3V29M4 10H28M4 16H28M4 22H28"/></svg><span>Фото добавим после согласования</span></div></div><figcaption>Москитные сетки, лоджии и рольставни</figcaption></figure></div>
+<h3>Образцы профилей в офисе</h3><div class="pair samples"><figure><div class="pic "><img src="softline.webp" alt="Образец оконного профиля Softline в офисе" onerror="this.remove()"><div><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M4 11L16 4L28 11V23L16 30L4 23ZM4 11L16 18L28 11M16 18V30M10 8L22 15V26"/></svg><span>Фото добавим после согласования</span></div></div><figcaption>Образец оконного профиля Softline в офисе</figcaption></figure><figure><div class="pic "><img src="wood.webp" alt="Образец профиля под дерево" onerror="this.remove()"><div><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M4 11L16 4L28 11V23L16 30L4 23ZM4 11L16 18L28 11M16 18V30M10 8L22 15V26"/></svg><span>Фото добавим после согласования</span></div></div><figcaption>Образец профиля под дерево</figcaption></figure></div></section>
+<div class="sky"><section class="wrap" id="contacts"><h2>Контакты</h2><div class="pair"><div class="phones"><a href="tel:+74852320205"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M8 3L13 10L10 14Q13 20 18 22L22 19L29 24Q27 31 20 28Q6 23 3 10Q2 5 8 3Z"/></svg>+7 (4852) 32-02-05</a><a href="tel:+79023335735"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M8 3L13 10L10 14Q13 20 18 22L22 19L29 24Q27 31 20 28Q6 23 3 10Q2 5 8 3Z"/></svg>+7 (902) 333-57-35</a><a href="tel:+74852935735"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M8 3L13 10L10 14Q13 20 18 22L22 19L29 24Q27 31 20 28Q6 23 3 10Q2 5 8 3Z"/></svg>+7 (4852) 93-57-35</a><a class="rating" target="_blank" rel="noopener noreferrer" href="https://yandex.ru/maps/?text=Веста+Республиканская+60/17+Ярославль"><strong>★ 4,8</strong>16 оценок · 15 отзывов <span>Яндекс Карты ↗</span></a></div>
+<div class="box"><h3>Как найти вход</h3><a target="_blank" rel="noopener noreferrer" href="https://yandex.ru/maps/?text=Веста+Республиканская+60/17+Ярославль">г. Ярославль, Республиканская ул., 60/17 ↗</a><p>Открыто до 18:00 · График уточняйте по телефону</p><figure><div class="pic "><img src="office.webp" alt="Вход в офис, ул. Республиканская, 60/17" onerror="this.remove()"><div><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M4 28H28M7 28V3H25V28M10 28V6H22V28M18 17H20"/></svg><span>Фото добавим после согласования</span></div></div><figcaption>Вход в офис, ул. Республиканская, 60/17</figcaption></figure></div></div></section></div>
+<section class="wrap faq"><h2>Частые вопросы</h2>
+<details><summary>Насколько актуальны цены?</summary>Прайс на Яндекс Картах давно не обновлялся. Цены ориентировочные, уточните стоимость по телефону.</details>
+<details><summary>Как узнать стоимость окна или двери?</summary>Для расчёта нужны размеры конструкции. Отметьте нужное направление в калькуляторе и позвоните нам, чтобы обсудить замеры.</details>
+<details><summary>Сколько стоит выезд мастера?</summary>В прайсе указан выезд за 350 ₽. Актуальную цену и условия бесплатного выезда уточняйте по телефону.</details>
+<details><summary>Когда обновятся фотографии и данные?</summary>После согласования с компанией «Веста» добавим фотографии и обновим цены и сведения об услугах.</details></section></main>
+<footer><div class="wrap"><div class="foot"><a class="logo" href="#top" aria-label="Веста, на главную"><span class="brand-image"><img src="vesta-logo.webp" alt="Веста — Vesta COMPANY" onload="this.parentElement.classList.toggle('square',this.naturalWidth===this.naturalHeight)" onerror="this.parentElement.hidden=true;this.parentElement.nextElementSibling.hidden=false"></span><b hidden>Веста</b></a><div><strong>Разделы</strong><a href="#services">Услуги</a><a href="#prices">Прайс</a><a href="#calc">Калькулятор</a><a href="#gallery">Галерея</a><a href="#contacts">Контакты</a></div><div><strong>Направления</strong><a href="#services">Окна и двери</a><a href="#services">Балконы и лоджии</a><a href="#services">Жалюзи и рольставни</a><a href="#prices">Ремонт окон</a></div><div><strong>Телефоны</strong><a href="tel:+74852320205"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M8 3L13 10L10 14Q13 20 18 22L22 19L29 24Q27 31 20 28Q6 23 3 10Q2 5 8 3Z"/></svg>+7 (4852) 32-02-05</a><a href="tel:+79023335735"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M8 3L13 10L10 14Q13 20 18 22L22 19L29 24Q27 31 20 28Q6 23 3 10Q2 5 8 3Z"/></svg>+7 (902) 333-57-35</a><a href="tel:+74852935735"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M8 3L13 10L10 14Q13 20 18 22L22 19L29 24Q27 31 20 28Q6 23 3 10Q2 5 8 3Z"/></svg>+7 (4852) 93-57-35</a></div></div><p>Демонстрационная версия сайта. Описание и цены взяты из карточки на Яндекс Картах и логотипа компании и носят ориентировочный характер.</p><button type="button" id="info">О демо-версии и данных</button></div></footer>
+<a class="quick btn" href="tel:+79023335735"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M8 3L13 10L10 14Q13 20 18 22L22 19L29 24Q27 31 20 28Q6 23 3 10Q2 5 8 3Z"/></svg>Позвонить</a>
+<dialog id="viewer" aria-label="Просмотр фотографии"><button type="button" class="close" aria-label="Закрыть">×</button></dialog><dialog id="request"><button type="button" class="close" aria-label="Закрыть">×</button><h3></h3><form novalidate><label>Имя<input name="client" autocomplete="name" required pattern=".*\S.*" placeholder="Как к вам обращаться?"></label><label>Телефон<input type="tel" autocomplete="tel" required placeholder="+7 (___) ___-__-__" pattern="\+7 \([0-9]{3}\) [0-9]{3}-[0-9]{2}-[0-9]{2}"></label>
+ <label class="agree"><input type="checkbox" required><span>Соглашаюсь на обработку данных для подготовки заявки. <a href="#about" aria-haspopup="dialog">О демо-версии и данных</a></span></label>
+ <button type="submit" class="btn">Скопировать заявку</button><div role="status" hidden></div>
+ <textarea readonly hidden aria-label="Текст заявки"></textarea><small>Демо-режим. Данные не отправляются.</small></form></dialog>
+<dialog id="about"><button type="button" class="close" aria-label="Закрыть">×</button><h3>О демо-версии и данных</h3><p>Демонстрационная версия сайта. Описание и цены взяты из карточки на Яндекс Картах и логотипа компании и носят ориентировочный характер.</p><p>Заявка копируется на вашем устройстве. Сервер её не получает. В браузере сохраняется только отметка о закрытии уведомления.</p></dialog>
+<div id="cookie" hidden>Сайт запоминает закрытие этого уведомления в браузере.<button type="button">Понятно</button></div>
+<script>const $=s=>document.querySelector(s), all=s=>[...document.querySelectorAll(s)];
+const items=all('[data-cost]').map(row=>({
+ name:row.cells[0].firstChild.textContent, unit:row.cells[1].textContent.replace('1 ',''), price:Number(row.dataset.cost), count:0
+}));
+const rub=n=>String(n).replace(/\B(?=(\d{3})+(?!\d))/g,' ')+' ₽';
+const popular=[4,1,2,11,13,17];
+for(const id of [...popular,3,5,7,8,9,10,12,14,15,16,18,6]){
+ const item=items[id-1], row=document.createElement('div');
+ row.className='line row';
+ row.innerHTML='<div>'+item.name+'<small>'+rub(item.price)+(item.unit?' / '+item.unit:'')+'</small></div><div class="step"><button type="button">−</button><b>0</b><button type="button">+</button></div>';
+ item.row=row;
+ item.limit=id===6?1:Infinity;
+ row.querySelectorAll('button').forEach((btn,i)=>{
+  btn.setAttribute('aria-label',(i?'Добавить ':'Убрать ')+item.name);
+  btn.onclick=()=>{item.count=Math.min(item.limit,Math.max(0,item.count+(i?1:-1)));update()};
+ });
+ $(popular.includes(id)?'#popular':'#extra').append(row);
+}
+function clearStatus(form){
+ const status=form.querySelector('[role=status]'),area=form.querySelector('textarea');
+ status.hidden=true;
+ status.textContent='';
+ area.hidden=true;
+ area.value='';
+ form.copyToken=null;
+}
+function update(){
+ let total=0, lines=[];
+ items.forEach(item=>{
+  item.row.querySelector('b').textContent=item.count;
+  item.row.querySelector('button').disabled=!item.count;
+  item.row.querySelector('button:last-child').disabled=item.count>=item.limit;
+  if(!item.count)return;
+  total+=item.price*item.count;
+  lines.push(item.name+' × '+item.count+(item.unit?' '+item.unit:'')+' — '+rub(item.price*item.count));
+ });
+ const measurements=all('.checks input:checked').map(el=>el.value);
+ if(measurements.length)lines.push('По замерам: '+measurements.join(', '));
+ $('output').textContent=measurements.length?(total?'от '+rub(total)+' + расчёт по замерам':'По замерам'):rub(total);
+ $('#hint').textContent=total?'Примерно, прайс давно не обновлялся':measurements.length?'Стоимость уточняйте по телефону':'Выберите услуги или направления для расчёта';
+ clearStatus($('#calc form'));
+ return lines;
+}
+$('.checks').onchange=update;
+$('#reset').onclick=()=>{items.forEach(i=>i.count=0);all('.checks input').forEach(el=>el.checked=false);update()};
+update();
+function toggleMenu(open){
+ $('#menu').hidden=!open;
+ $('#burger').setAttribute('aria-expanded',String(open));
+}
+$('#burger').onclick=()=>toggleMenu($('#menu').hidden);
+$('#menu').onclick=()=>toggleMenu(false);
+document.addEventListener('keydown',e=>{if(e.key==='Escape')toggleMenu(false)});
+matchMedia('(min-width:1080px)').onchange=()=>toggleMenu(false);
+const checks=all('.checks input');
+const directions=[[0],[1],[2],[3],[4],[5,6],[7]];
+all('#services a[href="#calc"]').forEach((link,index)=>{
+ link.addEventListener('click',event=>{
+  if(event.ctrlKey||event.metaKey||event.shiftKey||event.altKey)return;
+  event.preventDefault();
+  directions[index].forEach(i=>checks[i].checked=true);
+  update();
+  const calc=$('#calc');
+  calc.tabIndex=-1;
+  calc.focus({preventScroll:true});
+  calc.scrollIntoView({behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth'});
+ });
+});
+const request=$('#request'),requestForm=$('#request form');
+all('[data-open]').forEach(btn=>btn.onclick=()=>{
+ const heading=$('#request h3');
+ if(requestForm.copied && heading.textContent!==btn.textContent){
+  requestForm.reset();
+  requestForm.copied=false;
+ }
+ heading.textContent=btn.textContent;
+ clearStatus(requestForm);
+ requestForm.querySelectorAll('input').forEach(input=>showError(input,''));
+ request.showModal();
+});
+all('#info,a[href="#about"]').forEach(link=>link.onclick=e=>{
+ e.preventDefault();
+ $('#about').showModal();
+});
+all('.close').forEach(btn=>btn.onclick=()=>btn.closest('dialog').close());
+all('dialog').forEach(dialog=>dialog.addEventListener('click',e=>{
+ if(e.target!==dialog)return;
+ const r=dialog.getBoundingClientRect();
+ if(e.clientX<r.left||e.clientX>=r.right||e.clientY<r.top||e.clientY>=r.bottom)dialog.close();
+}));
+const key='vesta_demo_cookie_accepted';
+try{$('#cookie').hidden=localStorage.getItem(key)==='1'}catch{}
+$('#cookie button').onclick=()=>{$('#cookie').hidden=true;try{localStorage.setItem(key,'1')}catch{}};
+
+function maskPhone(tel){
+ let last='';
+ tel.form.addEventListener('reset',()=>last='');
+ tel.oninput=e=>{
+  const raw=tel.value;
+  const caret=tel.selectionStart??raw.length;
+  const removing=(e.inputType||'').startsWith('delete')||(!e.inputType&&raw.length<last.length);
+  let digits=raw.replace(/\D/g,'');
+  let pos=raw.slice(0,caret).replace(/\D/g,'').length;
+  const prefix=raw.startsWith('+7')||(/^([78])/.test(digits)&&(digits.length===11||digits.length===1&&!removing));
+  if(prefix){digits=digits.slice(1);pos=Math.max(0,pos-1)}
+  if(removing&&last&&raw.length<last.length){
+   const old=last.slice(2).replace(/\D/g,'');
+   const forward=e.inputType==='deleteContentForward'||caret===0;
+   // Removing a separator should delete the adjacent digit in the same direction.
+   if(raw.replace(/\D/g,'')===last.replace(/\D/g,'') || (caret<=1&&digits===old)){
+    const index=Math.max(0,pos-(forward?0:1));
+    digits=old.slice(0,index)+old.slice(index+1);
+    pos=index;
+   }
+  }
+  digits=digits.slice(0,10);
+  let value='';
+  if(digits||prefix&&!removing){
+   value='+7 ('+digits.slice(0,3);
+   if(digits.length>3)value+=') '+digits.slice(3,6);
+   if(digits.length>6)value+='-'+digits.slice(6,8);
+   if(digits.length>8)value+='-'+digits.slice(8);
+  }
+  tel.value=last=value;
+  let next=4;
+  for(let n=0;next<value.length&&n<pos;next++)if(/\d/.test(value[next]))n++;
+  if(!value)next=0;
+  tel.setSelectionRange(next,next);
+ };
+}
+function showError(input,message){
+ const note=input.errorNote;
+ note.textContent=message;
+ note.hidden=!message;
+ if(message)input.setAttribute('aria-invalid','true');
+ else input.removeAttribute('aria-invalid');
+}
+function validate(form){
+ const name=form.elements.client,tel=form.querySelector('input[type=tel]'),agree=form.querySelector('[type=checkbox]');
+ if(name)showError(name,name.value.trim()?'':'Введите ваше имя.');
+ showError(tel,/^\+7 \(\d{3}\) \d{3}-\d{2}-\d{2}$/.test(tel.value)?'':'Введите полный номер телефона, включая 10 цифр после +7.');
+ showError(agree,agree.checked?'':'Подтвердите согласие на обработку данных.');
+ const first=form.querySelector('[aria-invalid=true]');
+ if(first)first.focus();
+ return !first;
+}
+for(const form of all('form')){
+ const tel=form.querySelector('input[type=tel]'),status=form.querySelector('[role=status]'),area=form.querySelector('textarea');
+ maskPhone(tel);
+ form.querySelectorAll('input').forEach((input,i)=>{
+  const note=document.createElement('span');
+  note.className='field-error';
+  note.id=form.closest('[id]').id+'-error-'+i;
+  note.hidden=true;
+  note.setAttribute('aria-live','polite');
+  input.setAttribute('aria-describedby',note.id);
+  input.errorNote=note;
+  input.closest('label').after(note);
+  input.addEventListener('input',()=>{
+   showError(input,'');
+   clearStatus(form);
+   form.copied=false;
+  });
+ });
+ form.onsubmit=async e=>{
+  e.preventDefault();
+  clearStatus(form);
+  if(!validate(form))return;
+  const client=form.elements.client;
+  const lines=client?[$('#request h3').textContent,'Имя: '+client.value.trim()]:update();
+  status.hidden=false;
+  status.className='error';
+  if(!lines.length){status.textContent='Выберите хотя бы одну услугу или направление.';return}
+  if(!client)lines.push('Ориентировочная стоимость: '+$('output').textContent);
+  const message=['Веста — Ярославль',...lines,'Телефон: '+tel.value].join('\n');
+  const token=Symbol();
+  form.copyToken=token;
+  status.textContent='Копирование…';
+  try{await navigator.clipboard.writeText(message)}
+  catch{
+   if(form.copyToken!==token)return;
+   area.value=message;area.hidden=false;area.select();
+   let done=false;
+   try{done=document.execCommand('copy')}catch{}
+   if(!done){status.textContent='Браузер запретил копирование. Скопируйте текст ниже вручную.';return}
+   area.hidden=true;
+   area.value='';
+  }
+  if(form.copyToken!==token)return;
+  form.copied=true;
+  status.className='';
+  status.innerHTML='Заявка скопирована в буфер обмена (демо-режим без сервера). В рабочей версии заявки будут приходить вам в нужный мессенджер или на почту. Для связи сейчас: <a href="tel:+79023335735">+7 (902) 333-57-35</a> или <a href="tel:+74852320205">+7 (4852) 32-02-05</a>.';
+ };
+}
+const viewer=$('#viewer');
+all('.pic img').forEach(photo=>{
+ photo.tabIndex=0;
+ photo.setAttribute('role','button');
+ photo.setAttribute('aria-label','Увеличить фото: '+photo.alt);
+ photo.onclick=()=>{
+  const full=new Image();
+  full.src=photo.src;full.alt=photo.alt;
+  viewer.append(full);viewer.showModal();
+ };
+ photo.onkeydown=e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();photo.click()}};
+});
+viewer.onclose=()=>viewer.querySelector('img')?.remove();
+</script></body></html>
